@@ -1,5 +1,5 @@
 <details>
-<summary><code>[]) psst.. ↴<</code></summary>
+<summary><code>[]) psst.. ↴</code></summary>
 
 <pre>
 █▄▀▄▀▄█     Coded by Shanx
@@ -15,14 +15,14 @@
 
 ### `> whoami`
 
-<pre>
+
 ↳ Banking / Capital Markets / Wealth.  
 ↳ AI × Design x Strategy.  
 ↳ 45+ countries. Three startups. One grew to 180 people.
-↳ Most of the fun serious machinery sits behind firewalls, audit  
-  trails, and people who say "regulatory perimeter" without irony.  
-  This is the  publicly shareable subset that cleared compliance.
-</pre>
+↳ Most of the fun serious machinery sits behind firewalls, audit<br> 
+&nbsp;&nbsp; trails, and people who say "regulatory perimeter" without irony.<br> 
+  &nbsp;&nbsp; This is the  publicly shareable subset that cleared compliance.<br> 
+
 
 ### `> ls -la repos/`
 ```
