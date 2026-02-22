@@ -16,9 +16,9 @@
 ### `> whoami`
 
 
-↳ Banking / Capital Markets / Wealth.  
-↳ AI × Design x Strategy.  
-↳ 45+ countries. Three startups. One grew to 180 people.
+↳ Banking / Capital Markets / Wealth.<br>  
+↳ AI × Design x Strategy.<br> 
+↳ 45+ countries. Three startups. One grew to 180 people.<br>
 ↳ Most of the fun serious machinery sits behind firewalls, audit<br> 
 &nbsp;&nbsp; trails, and people who say "regulatory perimeter" without irony.<br> 
   &nbsp;&nbsp; This is the  publicly shareable subset that cleared compliance.<br> 
