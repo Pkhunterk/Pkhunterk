@@ -1,16 +1,37 @@
-## Hi there 👋
+<details>
+<summary><code>[]) psst.. ↴<</code></summary>
 
-<!--
-**Pkhunterk/Pkhunterk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<pre>
+█▄▀▄▀▄█     Coded by Shanx
+█░▀░▀░█▄    Thanks for the peek =:-)
+█░▀░░░█─█
+█░░░▀░█▄▀
+▀▀▀▀▀▀▀
+</pre>
 
-Here are some ideas to get you started:
+</details>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+### `> whoami`
+
+<pre>
+↳ Banking / Capital Markets / Wealth.  
+↳ AI × Design x Strategy.  
+↳ 45+ countries. Three startups. One grew to 180 people.
+↳ Most of the fun serious machinery sits behind firewalls, audit  
+  trails, and people who say "regulatory perimeter" without irony.  
+  This is the  publicly shareable subset that cleared compliance.
+</pre>
+
+### `> ls -la repos/`
+```
+drwx------  private/    # because: banks, regulators, and NDAs
+drwx------  private/    # seriously, all of them
+drwx------  private/    # weekend mad-scientist builds too
+-rw-r--r--  README.md   # you are here
+```
+
+450+ contributions this year. All behind closed doors.  
+Server migrations, nginx tuning, and things that probably don't need building. But here we are.
+
